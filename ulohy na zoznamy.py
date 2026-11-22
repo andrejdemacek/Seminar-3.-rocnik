@@ -1,4 +1,3 @@
-"""
 znamky = [1, 2, 3, 4, 5]
 print(znamky[2])
 
@@ -80,4 +79,3 @@ print(sucet)
 cisla = [3, 8, 11, 14, 17, 20]
 parne = [x for x in cisla if x % 2 == 0]
 print (parne)
-"""
