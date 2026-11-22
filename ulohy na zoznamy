@@ -2,7 +2,7 @@
 znamky = [1, 2, 3, 4, 5]
 print(znamky[2])
 
-ovocie = ['banan', 'jablko', 'mango', 'kaki','ananas' ]
+ovocie = ['banan', 'jablko', 'mango', 'kaki', 'ananas']
 print(ovocie[3])
 print(ovocie[-2])
 print(ovocie[1:4])
