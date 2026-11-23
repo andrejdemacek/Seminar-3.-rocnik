@@ -1,3 +1,4 @@
+"""
 #vypis cisla od 1 do 20 a jeho vzajomne nasobky
 for i in range(1,21):
     print(f"{i} {i*i}")
@@ -161,7 +162,7 @@ while cislo > 0:
     cislo_otocene = cislo_otocene * 10 + cifra
     cislo //= 10
 if cislo_povodne < 0:
-    cislo_otocene = -cislo_otocene
+    cislo_otocene = 0 - cislo_otocene
     print(f"Cislo {cislo_povodne} odzadu je {cislo_otocene}.")
 else:
     print(f"Cislo {cislo_povodne} odzadu je {cislo_otocene}.")
@@ -286,7 +287,7 @@ for i in range(2, int(math.sqrt(cislo))):
         break
 if delitele == 0:
     print("Prvocislo ako repa.")
-
+"""
 #11
 n = int(input("Zadaj cislo: "))
 print("Prvociselny rozklad:", end=" ")
@@ -325,54 +326,3 @@ while n > 1:
     else:
         n = 3 * n + 1
 print(1)
-
-#Napíš program, ktorý bude náhodne generovať čísla (0-50), dovtedy pokial si nevygeneruje 0. Medzitým bude vypísovať,či sú čísla párne alebo nepárne, kým nepadne 0.
-from random import randint as rnd
-while True:
-    cislo = int(rnd(0, 50))
-    if cislo != 0:
-        if cislo % 2 == 0:
-            print(f"Cislo {cislo} je parne.")
-        else:
-            print(f"Cislo {cislo} je neparne.")
-    else:
-        print("Padla 0.")
-        break
-
-#Napíš program, ktorý bude generovať dve náhodné čísla od 1-20. Bude ich generovať dovtedy, pokiaľ nebudú rovnaké. Ak budú rovnaké generovanie sa skončí. Keď nebudú rovné, program, bude určovať, ktoré je menšie alebo väčšie.
-from random import randint as rnd
-while True:
-    a = int(rnd(1, 20))
-    b = int(rnd(1, 20))
-    if a == b:
-        print(f"cislo {a} = cislo {b}")
-        break
-    elif a > b:
-        print(f"cislo {a} > cislo {b}")
-    else:
-        print(f"cislo {a} < cislo {b}")
-
-from random import randint as rnd
-pocet = 0
-print(end = "")
-a_m = input('Zadaj "a" (automaticke) alebo "m" (manualne(enterom po jednom)).\n')
-while True:
-    if a_m == "a":
-        print()
-    elif a_m == "m":
-        input()
-    else:
-        print("Neznama hodnota.")
-        break
-    a, b, c = [int(rnd(0, 10)), int(rnd(0, 10)), int(rnd(0, 10))]
-    if a == 7 and b == 7 and c == 7:
-        print()
-        print("*" * 7,)
-        print(f"*{a},{b},{c}*")
-        print("*" * 7)
-        print(f"Prehal si {pocet}-krat.")
-        print()
-        break
-    else:
-        print(f"{a},{b},{c}", end = "")
-        pocet += 1
