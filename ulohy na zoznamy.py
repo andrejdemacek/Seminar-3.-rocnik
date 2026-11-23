@@ -127,6 +127,5 @@ print(delitelne_piatimi)
 #7
 znamky = [int(input(f"Zadaj znamku: ")) for i in range(5)]
 priemer = sum(znamky) / len(znamky)
-
 print("Znamky:", znamky)
 print("Priemer:", priemer)
